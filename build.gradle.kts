@@ -1,6 +1,5 @@
-// Top-level build file where you can add configuration options common to all sub-projects/modules.
-plugins {
-    alias(libs.plugins.android.application) apply false
-    alias(libs.plugins.kotlin.android) apply false
-    alias(libs.plugins.google.android.libraries.mapsplatform.secrets.gradle.plugin) apply false
-}
+// The buildscript block should be completely removed.
+// The allprojects block can also be removed as repositories are defined in settings.gradle.kts
+
+// This file might become empty, or you might apply plugins to sub-projects here if needed,
+// but for this specific error, the fix is removing the outdated blocks.
